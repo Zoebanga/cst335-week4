@@ -1,0 +1,13 @@
+loan_id,loan_date,campus,item_category
+13,2025-02-02,StPaul,laptop
+14,2025-02-05,Online,camera
+15,2025-02-10,StPaul,projector
+16,2025-02-12,Online,laptop
+17,2025-02-15,StPaul,camera
+18,2025-02-18,Online,projector
+19,2025-02-20,StPaul,laptop
+20,2025-02-22,Online,camera
+21,2025-02-25,StPaul,projector
+22,2025-02-26,Online,laptop
+23,2025-02-27,StPaul,camera
+24,2025-02-28,Online,projector
